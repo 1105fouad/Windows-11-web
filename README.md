@@ -71,3 +71,8 @@ Open [http://localhost:3000](http://localhost:3000) with your browser to see the
 
 
 *Disclaimer: This project is a clone for educational and demonstration purposes and is not affiliated with or endorsed by Microsoft. It is intended to showcase the capabilities of Next.js, Chakra UI, and React TypeScript in creating complex user interfaces.*
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
